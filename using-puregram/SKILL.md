@@ -826,6 +826,8 @@ multiple `catch` handlers can be registered — they all run in registration ord
 
 ## polling vs webhook
 
+for telegram's hosted serverless runtime (no server, no token in code), see the `puregram-serverless` sibling skill instead
+
 ### polling
 
 simplest transport — long-poll `getUpdates`, dispatch each batch, repeat. great for development, fine for small bots:

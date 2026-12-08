@@ -193,6 +193,8 @@ tg.extend(mediaCacher({
 }))
 ```
 
+on telegram serverless, use `new TelegramKvStorage({ prefix: 'media', store: cache })` from `@puregram/serverless/storage` with `keyStrategy: 'hash'` and the sdk's `fetch` — see the `puregram-serverless` skill.
+
 see the `puregram-storage` sibling skill for the full `KVStorage<V>` contract and a redis-flavored example. `@puregram/media-cacher` re-exports `MemoryStorage` and the `KVStorage` type for convenience.
 
 ## options

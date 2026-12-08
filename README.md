@@ -29,6 +29,7 @@ these skills are designed for [skills.sh](https://skills.sh) and any agent-skill
 - [**puregram-inline-message-id**](./puregram-inline-message-id/SKILL.md) — TL parser for telegram's `inline_message_id` blob; legacy + modern wire shapes
 - [**puregram-stream**](./puregram-stream/SKILL.md) — stream LLM output to telegram via animated `sendMessageDraft` previews; adapters for openai / anthropic / vercel ai / ollama / langchain
 - [**puregram-throttler**](./puregram-throttler/SKILL.md) — outbound rate-limit middleware; sliding-window buckets keep your bot under telegram's ~30 rps / per-chat / per-group soft limits
+- [**puregram-serverless**](./puregram-serverless/SKILL.md) — telegram's hosted runtime: `createBot`, the `tgcloud/` builder, mini app endpoints, background tasks + cron schedules, `kv` / `cache` / `db`-backed storage, runtime limits
 
 ### telegram bot api (any SDK)
 
